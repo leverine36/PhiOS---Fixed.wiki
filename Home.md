@@ -1,3 +1,5 @@
+# Quick Start
+
 1. Drag the PhiOS-Fixed folder into your project's assets directory.
 
 2. The best place to start is to check out the ExampleScene under the PhiOS-Fixed/Scenes folder.
